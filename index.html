@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Darwin Andino | Portfolio of a Linux, DevOps and automation enthusiast.">
+    <title>Darwin Andino | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#home">Darwin Andino</a>
+            <nav class="nav-menu" aria-label="Primary navigation">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="home">
+        <section class="hero">
+            <div class="hero-copy container">
+                <p class="eyebrow">Hi, I&apos;m Darwin</p>
+                <h1>Building reliable systems, automation and software with a Linux-first mindset.</h1>
+                <p class="hero-text">SMR Technician in Microcomputer Systems and Networks and an aspiring ASIR student. I enjoy combining clean code, infrastructure automation and strong system design to deliver solutions that scale.</p>
+                <div class="hero-actions">
+                    <a class="button primary" href="#projects">See Projects</a>
+                    <a class="button secondary" href="#contact">Get in Touch</a>
+                </div>
+            </div>
+            <div class="hero-image container">
+                <img src="media/profile.jpg" alt="Portrait of Darwin Andino">
+            </div>
+        </section>
+
+        <section id="about" class="section container">
+            <div class="section-header">
+                <p class="section-label">About Me</p>
+                <h2>Focused on DevOps, infrastructure and automation.</h2>
+            </div>
+            <div class="section-content">
+                <p>I&apos;m passionate about programming, Linux systems, automation and clean software design. My goal is to build a strong foundation in infrastructure, development and automation while progressing towards a career in DevOps Engineering.</p>
+                <div class="skills-grid">
+                    <span>Linux</span>
+                    <span>Shell Scripting</span>
+                    <span>Networking</span>
+                    <span>Docker</span>
+                    <span>CI/CD</span>
+                    <span>System Administration</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section container">
+            <div class="section-header">
+                <p class="section-label">Experience</p>
+                <h2>Work and internship highlights.</h2>
+            </div>
+            <div class="grid cards-grid">
+                <article class="card">
+                    <h3>Technical Assistant Intern</h3>
+                    <p class="card-subtitle">Alt64 Málaga · 2024</p>
+                    <p>Provided technical support, diagnosed hardware and software issues, and assisted with the maintenance of computer systems to keep operations running smoothly.</p>
+                </article>
+                <article class="card">
+                    <h3>IT Support Intern</h3>
+                    <p class="card-subtitle">Delegación Territorial de Justicia · 2026</p>
+                    <p>Collaborated on infrastructure maintenance and supported IT operations for local government services, gaining experience with network environments and administrative systems.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects" class="section container">
+            <div class="section-header">
+                <p class="section-label">Projects</p>
+                <h2>Work that demonstrates my skills.</h2>
+            </div>
+            <div class="grid projects-grid">
+                <article class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>Designed and developed a responsive personal portfolio website using HTML, CSS, and JavaScript to showcase experience, projects and technical interests.</p>
+                </article>
+                <article class="project-card">
+                    <h3>Linux Automation Scripts</h3>
+                    <p>Created Bash scripts to automate recurring tasks, simplify system maintenance and improve reliability on Linux environments.</p>
+                </article>
+                <article class="project-card">
+                    <h3>DevOps Tools Exploration</h3>
+                    <p>Explored Docker, Jenkins and Ansible through hands-on labs and mini-projects to grow practical knowledge in infrastructure automation.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section container contact-section">
+            <div class="section-header">
+                <p class="section-label">Contact</p>
+                <h2>Let&apos;s collaborate on the next project.</h2>
+            </div>
+            <p>If you are looking for support with infrastructure, automation or system administration, I&apos;m available for internships and early-career roles.</p>
+            <div class="contact-list">
+                <a class="button primary" href="mailto:andino391noe@gmail.co">Send an Email</a>
+                <a class="button secondary" href="#about">Learn More</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year"></span> Darwin Andino. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
